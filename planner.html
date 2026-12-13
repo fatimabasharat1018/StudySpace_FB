@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudySpace | Study Planner</title>
+      <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <header class="site-header">   
+     <a class="logo" href="index.html">StudySpace<span>.</span></a>
+    <nav class="main-navigation"> 
+     <a href="index.html">Home</a>           
+     <a class="active" href="planner.html">Study Planner</a>            
+     <a href="notes.html">My Notes</a>           
+     <a href="productivity.html">Productivity</a> 
+     <a href="motivation.html">Motivation Corner</a>      
+     </nav>    
+     </header>
+     <main>
+         <section class="page-intro">            
+        <p class="eyebrow">MAKE A LITTLE PLAN</p>            
+        <h1>Plan your study day.</h1>            
+        <p>A clear plan can make a busy day feel more manageable.</p>        
+    </section>
+     <section class="content-card">            
+    <div class="section-heading">                
+    <div>                    
+    <p class="eyebrow">YOUR DAILY ROUTINE</p>                     
+    <h2>Suggested schedule</h2>                
+ </div>                
+ <span class="soft-label">Sample timetable</span>           
+ </div>           
+ <div class="table-wrapper"></div>
+ <table class="Study-Table">
+      <thead>                        
+        <tr>                            
+        <th>Time</th>                           
+     <th>Subject</th>                            
+     <th>Activity</th>                       
+     </tr>                    
+    </thead>
+     <tbody>                        
+    <tr>                            
+     <td>9:00 AM</td>                            
+     <td>Programming</td>                            
+     <td>Practise basic coding</td>                        
+    </tr>                        
+    <tr>                            
+    <td>10:00 AM</td>                            
+    <td>Mathematics</td>                            
+    <td>Review lecture examples</td>                        
+    </tr>                        
+    <tr>                            
+    <td>11:00 AM</td>                            
+    <td>Break</td>                            
+    <td>Rest and recharge</td>                        
+    </tr>                       
+    <tr>                            
+    <td>11:30 AM</td>                            
+    <td>English</td>                            
+    <td>Read and make notes</td>                        
+    </tr>                    
+    </tbody>
+ </table>
+ </div>
+ </section>
+   <section class="content-card task-card">            
+<p class="eyebrow">YOUR TO-DO LIST</p>            
+<h2>My study tasks</h2>            
+<p class="muted-text">Add a task and mark it complete when you finish.</p>            
+<div class="task-entry">                
+<label class="visually-hidden" for="taskInput">Enter a study task</label>                
+<input id="taskInput" type="text" placeholder="For example: revise JavaScript notes">                
+<button class="primary-button" id="addTask" type="button">Add task</button> 
+<ul id="taskList">
+    <li>
+        <span class="task-text">Complete Assignment</span>
+
+        <div class="task-actions">
+            <button>Done</button>
+            <button>Delete</button>
+        </div>
+    </li>
+</ul>           
+</div>
+<p id="taskMessage" class="message" aria-live="polite"></p>
+<ul id="taskList" class="task-list"></ul>        
+</section>        
+<section class="tip-banner compact-banner">            
+<div>                
+    <p class="eyebrow">REMEMBER</p>                
+    <h2>Breaks are part of a good study plan.</h2>                
+    <p>Give your mind time to rest between focused sessions.</p>            
+</div>            
+ <div class="tip-symbol">n</div>         
+</section>
+     </main>
+     <footer class="site-footer">
+    <div class="footer-content">
+    <div class="footer-section">
+        <h2> StudySpace<span>.</span></h2>
+        <p>Your little corner for better learning, smart planning and productive days</p>
+        </div>
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+             <a class="active" href="planner.html">Study Planner</a>
+            <a class="active" href="notes.html">My Notes</a>
+            <a class="active" href="productivity.html">Productivity</a>
+            <a href="motivation.html">Motivation Corner</a>
+        </div>
+        <div class="footer-section">
+            <h3>Our purpose</h3>
+            <p>Helping students stay organised, focused and motivated throughout their learning journey</p>
+        </div>
+        <div class="footer-section">
+            <h3>A little Reminder</h3>
+            <p>Small steps every day lead to big acievements.</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>Study Space.
+            All rights reserved.😀
+        </p>
+        <p>Made for students, one step at a time ❤️</p>
+    </div>
+    </footer>
+      <script src="script.js"></script> 
+</body>
+</html>
